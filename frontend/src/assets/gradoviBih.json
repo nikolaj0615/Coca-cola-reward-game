@@ -1,0 +1,671 @@
+[
+  {
+    "naziv": "Banja Luka",
+    "poste": [
+      { "naziv": "Banja Luka", "postanski_broj": "78000" },
+      { "naziv": "Banja Luka 1", "postanski_broj": "78101" },
+      { "naziv": "Banja Luka 2", "postanski_broj": "78102" },
+      { "naziv": "Banja Luka 3", "postanski_broj": "78103" },
+      { "naziv": "Banja Luka 4", "postanski_broj": "78104" },
+      { "naziv": "Banja Luka 5", "postanski_broj": "78105" },
+      { "naziv": "Banja Luka 6", "postanski_broj": "78106" },
+      { "naziv": "Zaluzani", "postanski_broj": "78214" },
+      { "naziv": "Dragocaj", "postanski_broj": "78215" },
+      { "naziv": "Piskavica", "postanski_broj": "78217" },
+      { "naziv": "Bronzani Majdan", "postanski_broj": "78204" },
+      { "naziv": "Kola", "postanski_broj": "78207" },
+      { "naziv": "Stricici", "postanski_broj": "78208" },
+      { "naziv": "Vrbanja", "postanski_broj": "78211" }
+    ]
+  },
+  {
+    "naziv": "Bijeljina",
+    "poste": [
+      { "naziv": "Bijeljina", "postanski_broj": "76300" },
+      { "naziv": "Janja", "postanski_broj": "76316" },
+      { "naziv": "Dvorovi", "postanski_broj": "76311" },
+      { "naziv": "Brodac", "postanski_broj": "76313" },
+      { "naziv": "Batković", "postanski_broj": "76312" },
+      { "naziv": "Crnjelovo", "postanski_broj": "76328" },
+      { "naziv": "Dragaljevac", "postanski_broj": "76323" },
+      { "naziv": "Velika Obarska", "postanski_broj": "76329" }
+    ]
+  },
+  {
+    "naziv": "Brčko",
+    "poste": [
+      { "naziv": "Brčko", "postanski_broj": "76100" },
+      { "naziv": "Brčko Distrikt", "postanski_broj": "76000" },
+      { "naziv": "Brezik", "postanski_broj": "76109" },
+      { "naziv": "Brka", "postanski_broj": "76206" },
+      { "naziv": "Gornji Rahić", "postanski_broj": "76207" },
+      { "naziv": "Maoca", "postanski_broj": "76208" }
+    ]
+  },
+  {
+    "naziv": "Doboj",
+    "poste": [
+      { "naziv": "Doboj", "postanski_broj": "74000" },
+      { "naziv": "Doboj Jug", "postanski_broj": "74203" },
+      { "naziv": "Doboj Istok", "postanski_broj": "74206" },
+      { "naziv": "Klokotnica", "postanski_broj": "74207" },
+      { "naziv": "Stanari", "postanski_broj": "74208" },
+      { "naziv": "Kotorsko", "postanski_broj": "74215" },
+      { "naziv": "Majevac", "postanski_broj": "74216" },
+      { "naziv": "Podnovlje", "postanski_broj": "74217" },
+      { "naziv": "Usora", "postanski_broj": "74230" },
+      { "naziv": "Osjecani", "postanski_broj": "74225" }
+    ]
+  },
+  {
+    "naziv": "Foča",
+    "poste": [
+      { "naziv": "Foča", "postanski_broj": "73300" },
+      { "naziv": "Ustikolina", "postanski_broj": "73250" },
+      { "naziv": "Miljevina", "postanski_broj": "73313" },
+      { "naziv": "Brod kod Foče", "postanski_broj": "73309" },
+      { "naziv": "Celebici kod Foče", "postanski_broj": "73307" },
+      { "naziv": "Josanica", "postanski_broj": "73319" }
+    ]
+  },
+  {
+    "naziv": "Gacko",
+    "poste": [
+      { "naziv": "Gacko", "postanski_broj": "89240" },
+      { "naziv": "Avtovac", "postanski_broj": "89245" },
+      { "naziv": "Fojnica kod Gacka", "postanski_broj": "89247" },
+      { "naziv": "Cemerno", "postanski_broj": "89243" }
+    ]
+  },
+  {
+    "naziv": "Goražde",
+    "poste": [
+      { "naziv": "Goražde", "postanski_broj": "73000" },
+      { "naziv": "Prača", "postanski_broj": "73290" },
+      { "naziv": "Ilovača", "postanski_broj": "73208" },
+      { "naziv": "Srpsko Goražde", "postanski_broj": "73110" }
+    ]
+  },
+  {
+    "naziv": "Gradačac",
+    "poste": [
+      { "naziv": "Gradačac", "postanski_broj": "76250" },
+      { "naziv": "Pelagićevo", "postanski_broj": "76256" },
+      { "naziv": "Srnice", "postanski_broj": "76258" }
+    ]
+  },
+  {
+    "naziv": "Gradiška",
+    "poste": [
+      { "naziv": "Gradiška", "postanski_broj": "78400" },
+      { "naziv": "Gornji Podgradci", "postanski_broj": "78405" },
+      { "naziv": "Dubrave", "postanski_broj": "78411" },
+      { "naziv": "Nova Topola", "postanski_broj": "78418" },
+      { "naziv": "Cerovljani", "postanski_broj": "78403" },
+      { "naziv": "Orahova", "postanski_broj": "78406" }
+    ]
+  },
+  {
+    "naziv": "Jajce",
+    "poste": [
+      { "naziv": "Jajce", "postanski_broj": "70101" },
+      { "naziv": "Vinac", "postanski_broj": "70202" },
+      { "naziv": "Prusac", "postanski_broj": "70223" },
+      { "naziv": "Oborci", "postanski_broj": "70225" },
+      { "naziv": "Voljevac", "postanski_broj": "70246" }
+    ]
+  },
+  {
+    "naziv": "Kakanj",
+    "poste": [
+      { "naziv": "Kakanj", "postanski_broj": "72240" },
+      { "naziv": "Zabrđe", "postanski_broj": "72220" },
+      { "naziv": "Nemila", "postanski_broj": "72212" },
+      { "naziv": "Topčić Polje", "postanski_broj": "72213" }
+    ]
+  },
+  {
+    "naziv": "Kalesija",
+    "poste": [
+      { "naziv": "Kalesija", "postanski_broj": "75260" },
+      { "naziv": "Sapna", "postanski_broj": "75411" },
+      { "naziv": "Osmaci", "postanski_broj": "75406" }
+    ]
+  },
+  {
+    "naziv": "Kiseljak",
+    "poste": [
+      { "naziv": "Kiseljak", "postanski_broj": "71250" },
+      { "naziv": "Kresevo", "postanski_broj": "71260" },
+      { "naziv": "Fojnica", "postanski_broj": "71270" }
+    ]
+  },
+  {
+    "naziv": "Kladanj",
+    "poste": [
+      { "naziv": "Kladanj", "postanski_broj": "75280" },
+      { "naziv": "Stupari", "postanski_broj": "75283" },
+      { "naziv": "Paprača", "postanski_broj": "75435" }
+    ]
+  },
+  {
+    "naziv": "Ključ",
+    "poste": [
+      { "naziv": "Ključ", "postanski_broj": "79280" },
+      { "naziv": "Sanica Gornja", "postanski_broj": "79285" },
+      { "naziv": "Ribnik", "postanski_broj": "79288" }
+    ]
+  },
+  {
+    "naziv": "Konjic",
+    "poste": [
+      { "naziv": "Konjic", "postanski_broj": "88400" },
+      { "naziv": "Jablanica", "postanski_broj": "88420" },
+      { "naziv": "Ostrožac", "postanski_broj": "88423" },
+      { "naziv": "Prozor", "postanski_broj": "88440" },
+      { "naziv": "Čelebići", "postanski_broj": "88404" },
+      { "naziv": "Bradina", "postanski_broj": "88408" }
+    ]
+  },
+  {
+    "naziv": "Kotor Varoš",
+    "poste": [
+      { "naziv": "Kotor Varoš", "postanski_broj": "78220" },
+      { "naziv": "Maslovare", "postanski_broj": "78223" },
+      { "naziv": "Siprage", "postanski_broj": "78224" },
+      { "naziv": "Vrbanjci", "postanski_broj": "78225" },
+      { "naziv": "Zabrđe kod Kotor Varoši", "postanski_broj": "78221" },
+      { "naziv": "Liplje", "postanski_broj": "78222" }
+    ]
+  },
+  {
+    "naziv": "Kupres",
+    "poste": [
+      { "naziv": "Kupres", "postanski_broj": "80320" },
+      { "naziv": "Kongora", "postanski_broj": "80244" }
+    ]
+  },
+  {
+    "naziv": "Laktaši",
+    "poste": [
+      { "naziv": "Laktaši", "postanski_broj": "78250" },
+      { "naziv": "Trn", "postanski_broj": "78252" },
+      { "naziv": "Slatina Ilidža", "postanski_broj": "78253" }
+    ]
+  },
+  {
+    "naziv": "Livno",
+    "poste": [
+      { "naziv": "Livno", "postanski_broj": "80101" },
+      { "naziv": "Glamoč", "postanski_broj": "80230" },
+      { "naziv": "Bosansko Grahovo", "postanski_broj": "80270" },
+      { "naziv": "Drvar", "postanski_broj": "80260" },
+      { "naziv": "Tomislavgrad", "postanski_broj": "80240" }
+    ]
+  },
+  {
+    "naziv": "Lopare",
+    "poste": [
+      { "naziv": "Lopare", "postanski_broj": "75240" },
+      { "naziv": "Priboj kod Lopara", "postanski_broj": "75249" }
+    ]
+  },
+  {
+    "naziv": "Lukavac",
+    "poste": [
+      { "naziv": "Lukavac", "postanski_broj": "75300" },
+      { "naziv": "Lukavac Mjesto", "postanski_broj": "75301" },
+      { "naziv": "Poljice", "postanski_broj": "75303" },
+      { "naziv": "Turija", "postanski_broj": "75306" }
+    ]
+  },
+  {
+    "naziv": "Maglaj",
+    "poste": [
+      { "naziv": "Maglaj", "postanski_broj": "74250" },
+      { "naziv": "Novi Šeher", "postanski_broj": "74254" },
+      { "naziv": "Tešanj", "postanski_broj": "74260" },
+      { "naziv": "Jelah", "postanski_broj": "74264" },
+      { "naziv": "Tešanjka", "postanski_broj": "74266" }
+    ]
+  },
+  {
+    "naziv": "Modriča",
+    "poste": [
+      { "naziv": "Modriča", "postanski_broj": "74480" },
+      { "naziv": "Derventa", "postanski_broj": "74400" },
+      { "naziv": "Bosanski Brod", "postanski_broj": "74450" },
+      { "naziv": "Vukosavlje", "postanski_broj": "74470" }
+    ]
+  },
+  {
+    "naziv": "Mostar",
+    "poste": [
+      { "naziv": "Mostar", "postanski_broj": "88000" },
+      { "naziv": "Blagaj", "postanski_broj": "88201" },
+      { "naziv": "Kruševo", "postanski_broj": "88203" },
+      { "naziv": "Vrapcici", "postanski_broj": "88113" },
+      { "naziv": "Potoci", "postanski_broj": "88208" },
+      { "naziv": "Dreznica", "postanski_broj": "88215" },
+      { "naziv": "Široki Brijeg", "postanski_broj": "88220" },
+      { "naziv": "Ljuti Dolac", "postanski_broj": "88223" },
+      { "naziv": "Zitomislici", "postanski_broj": "88268" }
+    ]
+  },
+  {
+    "naziv": "Mrkonjić Grad",
+    "poste": [
+      { "naziv": "Mrkonjić Grad", "postanski_broj": "70260" },
+      { "naziv": "Sipovo", "postanski_broj": "78364" },
+      { "naziv": "Donji Vakuf", "postanski_broj": "70220" },
+      { "naziv": "Bugojno", "postanski_broj": "70230" },
+      { "naziv": "Gornji Vakuf Uskoplje", "postanski_broj": "70240" }
+    ]
+  },
+  {
+    "naziv": "Nevesinje",
+    "poste": [
+      { "naziv": "Nevesinje", "postanski_broj": "88280" },
+      { "naziv": "Berkovići", "postanski_broj": "88363" },
+      { "naziv": "Kalinovik", "postanski_broj": "71230" }
+    ]
+  },
+  {
+    "naziv": "Novi Grad",
+    "poste": [
+      { "naziv": "Bosanski Novi", "postanski_broj": "79220" },
+      { "naziv": "Dobrljin", "postanski_broj": "79223" },
+      { "naziv": "Bosanska Kostajnica", "postanski_broj": "79224" }
+    ]
+  },
+  {
+    "naziv": "Novi Travnik",
+    "poste": [
+      { "naziv": "Novi Travnik", "postanski_broj": "72290" },
+      { "naziv": "Vitez", "postanski_broj": "72250" },
+      { "naziv": "Busovača", "postanski_broj": "72260" }
+    ]
+  },
+  {
+    "naziv": "Odžak",
+    "poste": [
+      { "naziv": "Odžak", "postanski_broj": "76290" },
+      { "naziv": "Bosanski Šamac", "postanski_broj": "76230" },
+      { "naziv": "Domaljevac", "postanski_broj": "76233" },
+      { "naziv": "Orašje", "postanski_broj": "76270" }
+    ]
+  },
+  {
+    "naziv": "Olovo",
+    "poste": [
+      { "naziv": "Olovo", "postanski_broj": "71340" },
+      { "naziv": "Han Pijesak", "postanski_broj": "71360" },
+      { "naziv": "Sokolac", "postanski_broj": "71350" }
+    ]
+  },
+  {
+    "naziv": "Pale",
+    "poste": [
+      { "naziv": "Pale", "postanski_broj": "71420" },
+      { "naziv": "Jahorina", "postanski_broj": "71423" },
+      { "naziv": "Mokro", "postanski_broj": "71428" },
+      { "naziv": "Podgrab", "postanski_broj": "71425" }
+    ]
+  },
+  {
+    "naziv": "Prijedor",
+    "poste": [
+      { "naziv": "Prijedor", "postanski_broj": "79101" },
+      { "naziv": "Kozarac", "postanski_broj": "79002" },
+      { "naziv": "Omarska", "postanski_broj": "79203" },
+      { "naziv": "Ljubija", "postanski_broj": "79206" },
+      { "naziv": "Kozluk", "postanski_broj": "75413" },
+      { "naziv": "Lamovita", "postanski_broj": "79204" }
+    ]
+  },
+  {
+    "naziv": "Prnjavor",
+    "poste": [
+      { "naziv": "Prnjavor", "postanski_broj": "78430" },
+      { "naziv": "Lisnja", "postanski_broj": "78434" },
+      { "naziv": "Potočani", "postanski_broj": "78435" },
+      { "naziv": "Sibovska", "postanski_broj": "78433" }
+    ]
+  },
+  {
+    "naziv": "Rogatica",
+    "poste": [
+      { "naziv": "Rogatica", "postanski_broj": "73220" },
+      { "naziv": "Rudo", "postanski_broj": "73260" },
+      { "naziv": "Čajniče", "postanski_broj": "73280" },
+      { "naziv": "Uvac", "postanski_broj": "73265" },
+      { "naziv": "Vardište", "postanski_broj": "73249" }
+    ]
+  },
+  {
+    "naziv": "Sanski Most",
+    "poste": [
+      { "naziv": "Sanski Most", "postanski_broj": "79260" },
+      { "naziv": "Lusci Palanka", "postanski_broj": "79267" },
+      { "naziv": "Stari Majdan", "postanski_broj": "79268" }
+    ]
+  },
+  {
+    "naziv": "Sarajevo",
+    "poste": [
+      { "naziv": "Sarajevo", "postanski_broj": "71000" },
+      { "naziv": "Sarajevo - Centar", "postanski_broj": "71103" },
+      { "naziv": "Sarajevo - Novi Grad", "postanski_broj": "71160" },
+      { "naziv": "Sarajevo - Novo Sarajevo", "postanski_broj": "71120" },
+      { "naziv": "Sarajevo - Stari Grad", "postanski_broj": "71140" },
+      { "naziv": "Ilidža", "postanski_broj": "71210" },
+      { "naziv": "Blažuj", "postanski_broj": "71215" },
+      { "naziv": "Hrasnica", "postanski_broj": "71212" },
+      { "naziv": "Tarcin", "postanski_broj": "71244" },
+      { "naziv": "Pazaric", "postanski_broj": "71243" },
+      { "naziv": "Dobrinja", "postanski_broj": "71245" },
+      { "naziv": "Vogošća", "postanski_broj": "71320" },
+      { "naziv": "Semizovac", "postanski_broj": "71321" },
+      { "naziv": "Ilijaš", "postanski_broj": "71380" },
+      { "naziv": "Podlugovi", "postanski_broj": "71387" },
+      { "naziv": "Hadžići", "postanski_broj": "71240" },
+      { "naziv": "Trnovo", "postanski_broj": "71220" },
+      { "naziv": "Visoko", "postanski_broj": "71300" },
+      { "naziv": "Breza", "postanski_broj": "71370" },
+      { "naziv": "Vareš", "postanski_broj": "71330" }
+    ]
+  },
+  {
+    "naziv": "Sekovići",
+    "poste": [
+      { "naziv": "Sekovići", "postanski_broj": "75450" },
+      { "naziv": "Milići", "postanski_broj": "75446" },
+      { "naziv": "Vlasenica", "postanski_broj": "75440" }
+    ]
+  },
+  {
+    "naziv": "Sokolac",
+    "poste": [
+      { "naziv": "Sokolac", "postanski_broj": "71350" },
+      { "naziv": "Han Pijesak", "postanski_broj": "71360" },
+      { "naziv": "Knežina", "postanski_broj": "71356" }
+    ]
+  },
+  {
+    "naziv": "Srbac",
+    "poste": [
+      { "naziv": "Srbac", "postanski_broj": "78420" },
+      { "naziv": "Sitnesi", "postanski_broj": "78422" },
+      { "naziv": "Kobas", "postanski_broj": "78423" }
+    ]
+  },
+  {
+    "naziv": "Srebrenica",
+    "poste": [
+      { "naziv": "Srebrenica", "postanski_broj": "75430" },
+      { "naziv": "Skelani", "postanski_broj": "75436" },
+      { "naziv": "Bratunac", "postanski_broj": "75420" }
+    ]
+  },
+  {
+    "naziv": "Srebrenik",
+    "poste": [
+      { "naziv": "Srebrenik", "postanski_broj": "75350" },
+      { "naziv": "Gornja Tuzla", "postanski_broj": "75208" },
+      { "naziv": "Simin Han", "postanski_broj": "75207" }
+    ]
+  },
+  {
+    "naziv": "Stolac",
+    "poste": [
+      { "naziv": "Stolac", "postanski_broj": "88360" },
+      { "naziv": "Ljubinje", "postanski_broj": "88380" },
+      { "naziv": "Čapljina", "postanski_broj": "88300" },
+      { "naziv": "Neum", "postanski_broj": "88390" },
+      { "naziv": "Hutovo", "postanski_broj": "88394" }
+    ]
+  },
+  {
+    "naziv": "Šamac",
+    "poste": [
+      { "naziv": "Bosanski Šamac", "postanski_broj": "76230" },
+      { "naziv": "Pelagićevo", "postanski_broj": "76256" },
+      { "naziv": "Donja Mahala", "postanski_broj": "76274" }
+    ]
+  },
+  {
+    "naziv": "Teslić",
+    "poste": [
+      { "naziv": "Teslić", "postanski_broj": "74270" },
+      { "naziv": "Gornji Teslić", "postanski_broj": "74272" },
+      { "naziv": "Banja Vrućica", "postanski_broj": "74273" }
+    ]
+  },
+  {
+    "naziv": "Travnik",
+    "poste": [
+      { "naziv": "Travnik", "postanski_broj": "72270" },
+      { "naziv": "Dolac na Lašvi", "postanski_broj": "72278" },
+      { "naziv": "Han Bila", "postanski_broj": "72281" },
+      { "naziv": "Turbe", "postanski_broj": "72283" },
+      { "naziv": "Mehurići", "postanski_broj": "72282" },
+      { "naziv": "Guca Gora", "postanski_broj": "72277" },
+      { "naziv": "Nova Bila", "postanski_broj": "72276" }
+    ]
+  },
+  {
+    "naziv": "Trebinje",
+    "poste": [
+      { "naziv": "Trebinje", "postanski_broj": "89000" },
+      { "naziv": "Trebinja", "postanski_broj": "88375" },
+      { "naziv": "Bileca", "postanski_broj": "89230" },
+      { "naziv": "Divin", "postanski_broj": "89233" },
+      { "naziv": "Lastva", "postanski_broj": "89208" },
+      { "naziv": "Ljubomir", "postanski_broj": "89209" }
+    ]
+  },
+  {
+    "naziv": "Tuzla",
+    "poste": [
+      { "naziv": "Tuzla", "postanski_broj": "75000" },
+      { "naziv": "Bukinje", "postanski_broj": "75203" },
+      { "naziv": "Mramor", "postanski_broj": "75212" },
+      { "naziv": "Husino", "postanski_broj": "75216" },
+      { "naziv": "Kiseljak kod Tuzle", "postanski_broj": "75211" },
+      { "naziv": "Lipnica", "postanski_broj": "75213" },
+      { "naziv": "Ljubace", "postanski_broj": "75214" },
+      { "naziv": "Dokanj", "postanski_broj": "75206" },
+      { "naziv": "Banovići", "postanski_broj": "75290" },
+      { "naziv": "Zivinice", "postanski_broj": "75270" },
+      { "naziv": "Kalesija", "postanski_broj": "75260" },
+      { "naziv": "Gračanica", "postanski_broj": "75320" }
+    ]
+  },
+  {
+    "naziv": "Ugljevik",
+    "poste": [
+      { "naziv": "Ugljevik", "postanski_broj": "76330" },
+      { "naziv": "Lopare", "postanski_broj": "75240" }
+    ]
+  },
+  {
+    "naziv": "Višegrad",
+    "poste": [
+      { "naziv": "Višegrad", "postanski_broj": "73240" },
+      { "naziv": "Prelovo", "postanski_broj": "73245" },
+      { "naziv": "Zaborak", "postanski_broj": "73287" }
+    ]
+  },
+  {
+    "naziv": "Visoko",
+    "poste": [
+      { "naziv": "Visoko", "postanski_broj": "71300" },
+      { "naziv": "Kakanj", "postanski_broj": "72240" },
+      { "naziv": "Delijaš", "postanski_broj": "71223" }
+    ]
+  },
+  {
+    "naziv": "Vitez",
+    "poste": [
+      { "naziv": "Vitez", "postanski_broj": "72250" },
+      { "naziv": "Kaonik", "postanski_broj": "72265" }
+    ]
+  },
+  {
+    "naziv": "Vlasenica",
+    "poste": [
+      { "naziv": "Vlasenica", "postanski_broj": "75440" },
+      { "naziv": "Milići", "postanski_broj": "75446" },
+      { "naziv": "Dušanovo", "postanski_broj": "75445" }
+    ]
+  },
+  {
+    "naziv": "Zavidovići",
+    "poste": [
+      { "naziv": "Zavidovići", "postanski_broj": "72220" },
+      { "naziv": "Vozuća", "postanski_broj": "72227" },
+      { "naziv": "Zepče", "postanski_broj": "72230" }
+    ]
+  },
+  {
+    "naziv": "Zenica",
+    "poste": [
+      { "naziv": "Zenica", "postanski_broj": "72000" },
+      { "naziv": "Perin Han", "postanski_broj": "72112" },
+      { "naziv": "Lasva", "postanski_broj": "72216" },
+      { "naziv": "Stranjani", "postanski_broj": "72209" },
+      { "naziv": "Globarica", "postanski_broj": "72230" },
+      { "naziv": "Janjici", "postanski_broj": "72215" }
+    ]
+  },
+  {
+    "naziv": "Zvornik",
+    "poste": [
+      { "naziv": "Zvornik", "postanski_broj": "75400" },
+      { "naziv": "Caparde", "postanski_broj": "75405" },
+      { "naziv": "Drinjača", "postanski_broj": "75410" },
+      { "naziv": "Kozluk", "postanski_broj": "75413" },
+      { "naziv": "Teočak", "postanski_broj": "75414" },
+      { "naziv": "Pilica", "postanski_broj": "75412" }
+    ]
+  },
+  {
+    "naziv": "Žepče",
+    "poste": [
+      { "naziv": "Žepče", "postanski_broj": "72230" },
+      { "naziv": "Ozimica", "postanski_broj": "72238" }
+    ]
+  },
+  {
+    "naziv": "Bihać",
+    "poste": [
+      { "naziv": "Bihać", "postanski_broj": "77000" },
+      { "naziv": "Brekovica", "postanski_broj": "77205" },
+      { "naziv": "Kamenica", "postanski_broj": "77204" },
+      { "naziv": "Ripac", "postanski_broj": "77215" },
+      { "naziv": "Vrsta", "postanski_broj": "77203" }
+    ]
+  },
+  {
+    "naziv": "Bosanska Krupa",
+    "poste": [
+      { "naziv": "Bosanska Krupa", "postanski_broj": "77240" },
+      { "naziv": "Otoka", "postanski_broj": "77244" },
+      { "naziv": "Jezerski", "postanski_broj": "77241" },
+      { "naziv": "Dobro Selo", "postanski_broj": "77242" }
+    ]
+  },
+  {
+    "naziv": "Bosanski Petrovac",
+    "poste": [
+      { "naziv": "Bosanski Petrovac", "postanski_broj": "77250" },
+      { "naziv": "Kulen Vakuf", "postanski_broj": "77206" },
+      { "naziv": "Velika Gata", "postanski_broj": "77207" }
+    ]
+  },
+  {
+    "naziv": "Bužim",
+    "poste": [
+      { "naziv": "Bužim", "postanski_broj": "77245" },
+      { "naziv": "Coralici", "postanski_broj": "77226" }
+    ]
+  },
+  {
+    "naziv": "Cazin",
+    "poste": [
+      { "naziv": "Cazin", "postanski_broj": "77220" },
+      { "naziv": "Gornja Koprivna", "postanski_broj": "77222" },
+      { "naziv": "Izačić", "postanski_broj": "77208" },
+      { "naziv": "Pecigrad", "postanski_broj": "77227" }
+    ]
+  },
+  {
+    "naziv": "Velika Kladuša",
+    "poste": [
+      { "naziv": "Velika Kladuša", "postanski_broj": "77230" },
+      { "naziv": "Mala Kladuša", "postanski_broj": "77235" },
+      { "naziv": "Vrnograc", "postanski_broj": "77231" },
+      { "naziv": "Podzvizd", "postanski_broj": "77232" },
+      { "naziv": "Todorovo", "postanski_broj": "77233" }
+    ]
+  },
+  {
+    "naziv": "Čapljina",
+    "poste": [
+      { "naziv": "Čapljina", "postanski_broj": "88300" },
+      { "naziv": "Domanovići", "postanski_broj": "88305" },
+      { "naziv": "Počitelj", "postanski_broj": "88305" },
+      { "naziv": "Visići", "postanski_broj": "88307" }
+    ]
+  },
+  {
+    "naziv": "Čitluk",
+    "poste": [
+      { "naziv": "Čitluk", "postanski_broj": "88260" },
+      { "naziv": "Međugorje", "postanski_broj": "88266" },
+      { "naziv": "Cerin", "postanski_broj": "88265" }
+    ]
+  },
+  {
+    "naziv": "Grude",
+    "poste": [
+      { "naziv": "Grude", "postanski_broj": "88340" },
+      { "naziv": "Gorica", "postanski_broj": "88340" },
+      { "naziv": "Sovići", "postanski_broj": "88345" }
+    ]
+  },
+  {
+    "naziv": "Ljubuški",
+    "poste": [
+      { "naziv": "Ljubuški", "postanski_broj": "88320" },
+      { "naziv": "Klobuk", "postanski_broj": "88324" },
+      { "naziv": "Studenci", "postanski_broj": "88323" },
+      { "naziv": "Vitina", "postanski_broj": "88326" }
+    ]
+  },
+  {
+    "naziv": "Mostar - Zapad",
+    "poste": [
+      { "naziv": "Mostar Zapad", "postanski_broj": "88000" },
+      { "naziv": "Jare", "postanski_broj": "88224" },
+      { "naziv": "Kočerin", "postanski_broj": "88226" }
+    ]
+  },
+  {
+    "naziv": "Posušje",
+    "poste": [
+      { "naziv": "Posušje", "postanski_broj": "88240" },
+      { "naziv": "Rakitno", "postanski_broj": "88245" },
+      { "naziv": "Vir kod Posušja", "postanski_broj": "88247" }
+    ]
+  },
+  {
+    "naziv": "Tomislavgrad",
+    "poste": [
+      { "naziv": "Tomislavgrad", "postanski_broj": "80240" },
+      { "naziv": "Mesihovina", "postanski_broj": "80243" },
+      { "naziv": "Kongora", "postanski_broj": "80244" },
+      { "naziv": "Sujica", "postanski_broj": "80249" }
+    ]
+  }
+]
